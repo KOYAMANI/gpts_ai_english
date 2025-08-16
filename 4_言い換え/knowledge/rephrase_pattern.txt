@@ -1,0 +1,99 @@
+# 知識ファイル
+
+言い換えのパターンは以下4つです。
+
+## 1. 強弱の言い換え
+ニュアンスを弱める・強める形容詞や副詞の置き換え
+### 例
+- very hot / scorching（とても暑い → 灼熱の）
+- very cold / freezing（とても寒い → 凍えるほど寒い）
+- very good / excellent（とても良い → 素晴らしい）
+- very bad / terrible（とても悪い → ひどい）
+- very big / enormous（とても大きい → 巨大な）
+- very small / tiny（とても小さい → ちっぽけな）
+- very tired / exhausted（とても疲れた → 疲れ果てた）
+- very happy / delighted（とても幸せ → 大喜びの）
+- very sad / miserable（とても悲しい → みじめな）
+- very hungry / starving（とてもお腹がすいた → 飢えている）
+- very angry / furious（とても怒っている → 激怒している）
+- very scared / terrified（とても怖い → 恐怖で震える）
+- very funny / hilarious（とても面白い → 爆笑もの）
+- very smart / brilliant（とても賢い → 天才的な）
+- very clean / spotless（とてもきれい → 完璧にきれい）
+- very dirty / filthy（とても汚い → 汚れだらけ）
+- very important / crucial（とても重要 → 極めて重要）
+- very cheap / inexpensive（とても安い → 安価な）
+- very expensive / costly（とても高い → 高額な）
+- very fast / rapid（とても速い → 急速な）
+
+## 2. 概念の言い換え
+意味は似ているが、直接的な単語から別のニュアンスを持つ表現に変える
+### 例
+- at the beach / near the ocean（ビーチで → 海の近くで）
+- I am planning to / I am considering（予定している → 検討している）
+- I’m looking forward / I’m excited（楽しみにしている → ワクワクしている）
+- travel with my family / go on a trip with my family（家族と旅行する → 家族旅行に行く）
+- In addition / Additionally（さらに → さらに）
+- eat lunch / have a meal（昼食を食べる → 食事をする）
+- start working / begin my job（働き始める → 仕事を始める）
+- go home / return home（家に行く → 家に帰る）
+- buy clothes / shop for clothes（服を買う → 服を探す・買う）
+- learn English / improve my English skills（英語を学ぶ → 英語力を向上させる）
+- talk with friends / have a conversation with friends（友達と話す → 会話する）
+- take a photo / capture a picture（写真を撮る → 撮影する）
+- walk in the park / stroll through the park（公園を歩く → 公園を散策する）
+- watch TV / view a television program（テレビを見る → テレビ番組を視聴する）
+- read a book / enjoy a novel（本を読む → 小説を楽しむ）
+- play games / engage in gaming（ゲームをする → ゲームに参加する）
+- go to school / attend school（学校に行く → 学校に通う）
+- drive a car / operate a vehicle（車を運転する → 車両を操縦する）
+- write a letter / compose a letter（手紙を書く → 手紙を作成する）
+- help my friend / assist my friend（友達を助ける → 支援する）
+
+## 3. カジュアル・フォーマルの言い換え
+同じ意味を状況や相手に応じて丁寧さを変える表現
+### 例
+- What's up? / How are you doing today?（調子どう？ → ご機嫌いかがですか？）
+- I'm gonna go. / I’m going to leave now.（行くね → これから失礼します）
+- Thanks a lot. / I really appreciate it.（ありがとう → 感謝いたします）
+- Sorry. / I apologize.（ごめん → お詫びします）
+- Can you help me? / Could you assist me?（手伝ってくれる？ → お手伝いいただけますか？）
+- I need your help. / I require your assistance.（助けが必要 → ご支援が必要です）
+- Let's meet up. / Let’s arrange a meeting.（会おう → 会議を設定しましょう）
+- Call me. / Please give me a call.（電話して → お電話ください）
+- I’m okay. / I’m fine, thank you.（大丈夫 → おかげさまで元気です）
+- See you later. / I look forward to seeing you again.（またね → またお会いできることを楽しみにしています）
+- Bye. / Goodbye.（じゃあね → さようなら）
+- Yeah. / Yes.（うん → はい）
+- Nope. / No.（いや → いいえ）
+- Really? / Is that so?（ほんとに？ → そうですか？）
+- Wait a sec. / Could you wait a moment, please?（ちょっと待って → 少々お待ちいただけますか？）
+- Hold on. / One moment, please.（待ってて → 少々お待ちください）
+- I don't know. / I’m not sure.（知らない → わかりません）
+- I guess so. / I believe so.（そうだと思う → そう思います）
+- Tell me. / Please let me know.（教えて → お知らせください）
+- Give me a hand. / Could you lend me a hand?（手伝って → 手を貸していただけますか？）
+
+## 4. ストーリーリテリング
+複合的に置き換えを行い文全体の意味を保持したまま再構築を行う
+### 例
+- She missed the bus because she woke up late./ After waking up late, she wasn’t able to catch the bus.
+- He broke his leg while skiing in the mountains./ While skiing in the mountains, he ended up with a broken leg.
+- I lost my wallet at the shopping mall yesterday./ Yesterday, my wallet went missing when I was at the shopping mall.
+- They decided to cancel the trip due to bad weather./ The bad weather made them decide to call off the trip.
+- She studied all night for the exam and passed with a high score./ After studying all night, she managed to pass the exam with flying colors.
+- He forgot to bring his passport to the airport./ At the airport, he realized he had left his passport at home.
+- I met my best friend at a language school in Canada./ My best friend and I first met while attending a language school in Canada.
+- She spilled coffee on her new dress./ Her new dress got stained when she accidentally spilled coffee on it.
+- The children were playing soccer in the park after school./ After school, the kids enjoyed a game of soccer in the park.
+- We moved to Tokyo last year because of my job./ My job transfer led us to move to Tokyo last year.
+- He bought a car that runs on electricity./ He purchased an electric-powered car.
+- I saw a beautiful rainbow after the rain stopped./ Once the rain ended, a beautiful rainbow appeared before my eyes.
+- She joined the gym to improve her health./ To boost her health, she signed up for a gym membership.
+- He got sick after eating raw seafood./ Eating raw seafood made him ill.
+- The meeting was postponed until next week./ They decided to delay the meeting to the following week.
+- I forgot to lock the door when I left home./ When leaving home, I accidentally forgot to lock the door.
+- She was promoted to manager after working for five years./ After five years of work, she earned a promotion to manager.
+- We celebrated his birthday at a fancy restaurant./ His birthday was celebrated at an upscale restaurant.
+- I learned to swim when I was a child./ My swimming skills began developing when I was a child.
+- He forgot to reply to her email./ Her email went unanswered because he forgot to reply.
